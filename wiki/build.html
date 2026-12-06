@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Build &amp; Testing</title>
+<style>body{font-family:Georgia,serif;max-width:720px;margin:2em auto;background:#0d1117;color:#c9d4e0}a{color:#ffb347}code{background:#1c2330;padding:1px 4px}</style></head>
+<body><p><a href="index.html">&larr; Wiki</a></p>
+<h1>Build &amp; Testing</h1>
+<p>No build step — plain HTML5 + vanilla JS. Open <code>game/index.html</code> in a browser, or serve the folder:</p>
+<pre><code>cd game && python3 -m http.server 8000</code></pre>
+<p>Tests (Node, no deps):</p>
+<pre><code>node game/tests/smoke.js   # 20 checks: data, flow, physics, AI, full bot race</code></pre>
+<p>Pipeline verification:</p>
+<pre><code>python3 tools/verify_build.py project-velocity-octane --where complete-games</code></pre>
+</body></html>
