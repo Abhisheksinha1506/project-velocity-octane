@@ -26,7 +26,7 @@ function buildTrack(track) {
     cum.push(cum[i - 1] + Math.hypot(b[0] - a[0], b[1] - a[1]));
   }
   const total = cum[cum.length - 1];
-  return { samples, cum, total, count: samples.length };
+  return { samples, cum, total, count: samples.length, laps: track.laps };
 }
 
 const TRACKS = {};

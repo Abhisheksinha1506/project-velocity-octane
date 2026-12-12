@@ -181,7 +181,7 @@ function drawRaceHUD(s, W, H) {
   ctx.fillStyle = '#fff'; ctx.font = '15px monospace';
   const t = s.raceTime;
   const mm = Math.floor(t / 60), ss = (t % 60).toFixed(2).padStart(5, '0');
-  ctx.fillText('LAP ' + Math.min(player.lap, tr.laps) + '/' + tr.laps + '   ' + mm + ':' + ss, W / 2, 60);
+  ctx.fillText('LAP ' + Math.min(Math.max(1, player.lap), tr.laps) + '/' + tr.laps + '   ' + mm + ':' + ss, W / 2, 60);
 
   // speed (bottom right)
   ctx.textAlign = 'right'; ctx.fillStyle = '#fff'; ctx.font = 'bold 26px monospace';
