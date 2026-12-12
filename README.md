@@ -1,5 +1,7 @@
 # Project Velocity "Octane" Tribute
 
+![Concept art: Japanese sports cars sweep along a sunlit Los Angeles coast road above the surf.](docs/concept-art.svg)
+
 An arcade circuit-racing game for the browser, built as a tribute to **Project Velocity "Octane"** — the 2006 PC racing title by Project Velocity (the studio later known for Evolution's racing games). This project reverse-engineers the *spirit* of that debug beta into a self-contained HTML5 canvas racer.
 
 > **Unofficial fan tribute.** Not affiliated with or endorsed by Project Velocity, Electronic Arts, or any rights holder. All code and art are original; vehicle names and statistics are factual data used for homage. See [Credits & Disclaimer](#credits--disclaimer).
