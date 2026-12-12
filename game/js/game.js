@@ -1,4 +1,4 @@
-// Project Velocity "Octane" — input shell + game flow
+// Apex Circuit 27 — input shell + game flow
 (function () {
 'use strict';
 const SIM = window.PV_SIM;

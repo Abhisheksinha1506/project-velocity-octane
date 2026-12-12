@@ -1,4 +1,4 @@
-// Project Velocity "Octane" — canvas renderer (top-down circuit view)
+// Apex Circuit 27 — canvas renderer (top-down circuit view)
 (function () {
 'use strict';
 const D = window.PV_DATA;
@@ -27,9 +27,9 @@ function draw(s) {
 }
 
 function drawTitle(s, W, H) {
-  centerText(W / 2, H / 2 - 60, 'PROJECT VELOCITY', 54, '#ffd23f', 'bold 54px Georgia,serif');
-  centerText(W / 2, H / 2 - 10, '"OCTANE" — 2006 debug beta tribute', 20, '#8aa8c8', '20px Georgia,serif');
-  centerText(W / 2, H / 2 + 50, 'Street racing · 25 JDM machines · LA Coast & London circuits', 16, '#c9d4e0', '16px monospace');
+  centerText(W / 2, H / 2 - 60, 'APEX CIRCUIT 27', 54, '#ffd23f', 'bold 54px Georgia,serif');
+  centerText(W / 2, H / 2 - 10, 'Unofficial fan game', 20, '#8aa8c8', '20px Georgia,serif');
+  centerText(W / 2, H / 2 + 50, 'Street racing · 27 street machines · LA Coast & London circuits', 16, '#c9d4e0', '16px monospace');
   centerText(W / 2, H / 2 + 110, 'Click or press Enter', 18, '#5fd35f', '18px monospace');
 }
 

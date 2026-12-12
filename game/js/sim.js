@@ -1,4 +1,4 @@
-// Project Velocity "Octane" — simulation core
+// Apex Circuit 27 — simulation core
 (function () {
 'use strict';
 const D = window.PV_DATA;
@@ -53,7 +53,7 @@ function carStats(carId) {
 function newGame() {
   return {
     scene: 'title', t: 0,
-    carId: 'RX7', trackId: 'lacost',
+    carId: 'ROTOR7', trackId: 'lacost',
     cars: [], lap: 0, raceTime: 0, countdown: 0, finished: false,
     positions: [], message: '', messageT: 0,
   };

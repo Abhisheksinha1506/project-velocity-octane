@@ -1,4 +1,4 @@
-// Project Velocity "Octane" — headless smoke test
+// Apex Circuit 27 — headless smoke test
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
@@ -25,7 +25,7 @@ ok(SIM.TRACKS.lacost.total > 3000, 'track has real length: ' + Math.floor(SIM.TR
 
 // 2. new game flow
 const s = SIM.newGame();
-ok(s.scene === 'title' && s.carId === 'RX7', 'defaults to RX-7 on LA Coast');
+ok(s.scene === 'title' && s.carId === 'ROTOR7', 'defaults to ROTOR 7 on LA Coast');
 SIM.startRace(s);
 ok(s.scene === 'race' && s.cars.length === 4, 'race starts with player + 3 rivals');
 ok(s.countdown > 0, 'countdown active');
@@ -40,7 +40,7 @@ ok(s.cars[0].speed > 0, 'car accelerates after GO');
 
 // 4. player physics: throttle, top speed cap, steering
 step(s, 10, { up: true });
-const st = SIM.carStats('RX7');
+const st = SIM.carStats('ROTOR7');
 const maxSpd = SIM.topSpeedPx(st);
 ok(s.cars[0].speed <= maxSpd + 1, 'speed capped near top: ' + Math.round(s.cars[0].speed) + '/' + Math.round(maxSpd));
 const x0 = s.cars[0].x, y0 = s.cars[0].y, h0 = s.cars[0].heading;
@@ -59,7 +59,7 @@ step(s, 3, {});
 ok(s.cars.slice(1).every(c => c.progress > 0 || c.lap > 0), 'AI rivals make progress');
 
 // 7. full race — bot drives racing line to finish
-const s2 = SIM.newGame(); s2.carId = 'MX5'; s2.trackId = 'london'; SIM.startRace(s2);
+const s2 = SIM.newGame(); s2.carId = 'KITE5'; s2.trackId = 'london'; SIM.startRace(s2);
 let guard = 0;
 while (s2.scene === 'race' && guard++ < 60 * 300) {
   // player bot: steer toward lookahead on centerline, full throttle
@@ -83,8 +83,8 @@ const pos = SIM.playerPos(s2);
 ok(pos >= 1 && pos <= 4, 'player position: P' + pos);
 
 // 8. different car stats differ
-const slow = SIM.carStats('C2'), fast = SIM.carStats('VIPER');
-ok(fast.top > slow.top && fast.bhp > slow.bhp, 'Viper outclasses C2 (real stats)');
+const slow = SIM.carStats('Cello 2'), fast = SIM.carStats('ADDER');
+ok(fast.top > slow.top && fast.bhp > slow.bhp, 'Adder outclasses Cello 2 (real stats)');
 
 // 9. restart
 const s3 = SIM.newGame(); Object.assign(s3, s2); SIM.startRace(s3);
